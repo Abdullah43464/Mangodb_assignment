@@ -5,14 +5,16 @@ import { userRouter } from './router/userRouter.js'
 dotenv.config()
 const app = express()
 
-const PORT = process.env.PORT || 8000
+const PORT = process.env.PORT || 3000
 
-app.get('/', (req, res) => {
+connectDatabase()
+
+app.get("/", (req, res) => {
     res.send('hello world')
 })
 
 
-app.use()
+app.use('/api')
 
 
 
